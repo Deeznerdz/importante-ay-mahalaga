@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="STICompanionApp.QRUploadPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="QR ; Upload">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="QR Code Scanner"
+                   FontSize="24"
+                   HorizontalOptions="Center" />
+
+            <Border BackgroundColor="LightGray"
+                    HeightRequest="200"
+                    StrokeShape="RoundRectangle 15">
+                <Label Text="Scanner Placeholder"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center" />
+            </Border>
+
+            <Button Text="Scan QR Code"
+                    Clicked="OnScanClicked"/>
+
+            <Label Text="Upload Requirements"
+                   FontSize="20"
+                   Margin="0,20,0,0"/>
+
+            <Button Text="Upload Document"
+                    Clicked="OnUploadClicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
